@@ -13,6 +13,10 @@ ul {
   list-style: none; /* Quita los puntos/viñetas */
 }
 
+body {
+    line-height: 1.5;
+}
+
 .container-global {
     width: 100vw;
     height: 100vh;
@@ -96,7 +100,37 @@ ul {
 
 }
 
+.article {
+    width: 100%;
 
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.card {
+    width: 933px;
+    padding: 30px 43px;
+    margin-bottom: 30px;
+    max-width: 100%;
+    border-radius: 20px;
+    color: var(--Tcolor-text-light);
+    background-color: var(--Tcolor-background-card);
+    box-shadow: 0 10px 10px #222;
+}
+
+.card > h2{
+    margin-bottom: 15px;
+}
+
+.footer {
+    width: 100%;
+    padding: 20px 20px;
+    color: var(--Tcolor-text-light);
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+}
 
 
 
