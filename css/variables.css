@@ -1,0 +1,23 @@
+:root {
+    --Tcolor-background-main: #2e2e2f;
+    --Tcolor-background-nav: #3e1a7d;
+    --Tcolor-gradient1: #380036;
+    --Tcolor-gradient2: #0CBABA;
+    --Tcolor-text-light: #eefefe;
+
+    --color-bg: #000000;
+    --color-primary: #304878;
+    --color-secondary: #7890a8;
+    --color-secondary2: #627588;
+    --color-secondary-brillant: #b7dbff;
+    --color-dark: #181848;
+    --color-accent: #f0a818;
+    --color-accent-ligth: #ffce6d;
+    --color-accent-ligth100: #ffefce;
+    --color-accent-dark: #4a3308;
+    --color-aux: #0b8185;
+    --color-aux1: #1f5f61;
+    --color-aux2: #00bab7;
+
+    --color-dark-bb: #181848bb;
+}
